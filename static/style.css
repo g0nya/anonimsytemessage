@@ -1,0 +1,116 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(100deg, rgb(58, 58, 145), purple);
+    min-height: 100vh;
+    padding-bottom: 60px;
+}
+
+.info {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+.info h1 {
+    font-size: 42px;
+    color: rgb(166, 120, 209);
+    margin-bottom: 15px;
+}
+
+.info p {
+    color: rgb(166, 120, 209);
+    font-size: 18px;
+}
+
+.form {
+    max-width: 500px;
+    margin: 0 auto 60px;
+    background: rgb(166, 120, 209);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(255, 29, 116, 0.2);
+}
+
+textarea, input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+textarea:focus, input:focus {
+    outline: none;
+    border-color: #e11d74;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 50px;
+    border: none;
+    background-color: purple;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: rgba(128, 0, 128, 0.576);
+}
+
+.feed {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.feed h2 {
+    text-align: center;
+    color: rgb(166, 120, 209);
+    margin-top: 70px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.card-text {
+    margin-bottom: 10px;
+    word-wrap: break-word;
+}
+
+.card-author {
+    font-size: 14px;
+    color: #777;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.card-date {
+    font-size: 12px;
+    color: #aaa;
+    display: block;
+}
